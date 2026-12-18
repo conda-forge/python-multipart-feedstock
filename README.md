@@ -13,9 +13,7 @@ Development: https://github.com/Kludex/python-multipart
 
 Documentation: https://multipart.fastapiexpert.com/
 
-python-multipart is an Apache2 licensed streaming multipart parser for Python.
-It's still under some development, but test coverage is currently 100%.
-Documentation is available [here](http://andrew-d.github.io/python-multipart/).
+Python-Multipart reads the data that a web browser sends when someone submits a form or uploads a file.
 
 Current build status
 ====================
